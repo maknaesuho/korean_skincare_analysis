@@ -70,6 +70,7 @@ The book index is built by running the first notebook in `ai_agent/`. The chat n
 * **Data Collection:** Selenium, BeautifulSoup
 * **Data Visualization:** Tableau, Altair, Matplotlib / Seaborn
 * **Web App Framework:** Streamlit
+* * **AI Agent:** OpenAi, Tavily, PyPDF, ChromaDB
 
 ---
 
