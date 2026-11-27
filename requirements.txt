@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.26
+altair>=5.0
+streamlit>=1.40
+openai>=1.40
+chromadb>=1.0
+tavily-python>=0.5
+pypdf>=5.0
+python-dotenv>=1.0

@@ -54,6 +54,13 @@ The culmination of this data analysis is an interactive web dashboard built with
    * Log-normalized Review Volume (30%)
    * Price-Value Efficiency (20%)
 4. **Visual Insights:** Embedded Altair charts providing real-time views of brand dominance and category breakdowns based on the user's selected filters.
+5. **Routine Guide:** A chat tab with an agent that picks its own tools.
+   * `search_docs` reads the Korean skincare book, indexed once by [ai_agent/01_rag_skincare_book.ipynb](ai_agent/01_rag_skincare_book.ipynb) into a Chroma collection.
+   * `search_products` looks up this catalog (brand, price, rating, skin type, concern).
+   * `search_web` uses Tavily for news, trends, and dermatological advice. Product recommendations come only from the catalog.
+   * The agent cites a book page or a URL, and says "I don't know" when the tools miss. It is not medical advice.
+
+The book index is built by running the first notebook in `ai_agent/`. The chat needs `OPENAI_API_KEY` and `TAVILY_API_KEY` in `ai_agent/.env` locally, or in Streamlit secrets when the app is deployed. See [ai_agent/.env.example](ai_agent/.env.example).
 
 ---
 
